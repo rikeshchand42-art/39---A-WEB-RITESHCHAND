@@ -100,13 +100,4 @@ Helper scripts inside `backend/`:
 4. Send the protected profile requests from the collection. They use `userToken` for authentication.
 5. Run `npm run db:show` from `backend/` to view the user records.
 
-To change the sample user's password, send **Change Password (Protected)** once. Its example changes `User@1234` to `NewPass@1234`. For another run, log in with the new password and update `currentPassword` in that request body to match. To restore the sample account password, run `npm run db:reset` followed by `npm run seed`; this drops and recreates the users table, so it deletes all user records.
-
-### Troubleshooting
-
-- **`Email and password are required` (400):** open the saved **Login Community User** request and confirm **Body → raw → JSON** is selected and contains the email/password. A newly created request tab has no body by default.
-- **`Authentication required` (401):** first send the saved login request and confirm `200 OK`; then use the protected request from the imported collection so its `{{userToken}}` Bearer token is supplied.
-- **`Route not found` (404):** verify the method and path. Change password is `PUT /api/auth/change-password`.
-- **Database connection failure:** confirm PostgreSQL is running and the host, port, username, password, and database settings in `backend/.env` are correct. The configured PostgreSQL user must be allowed to create the database on first setup.
-
 The Postman requests are for manual checks. Automated tests have not been added yet.
