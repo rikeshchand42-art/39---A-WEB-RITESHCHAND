@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/me"
+method: PUT
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{userToken}}
+body:
+  type: text
+  content: |-
+    {
+      "name": "Ritesh Chand",
+      "phone": "+977-9841234567",
+      "location": "New Baneshwor, Ward 10, Kathmandu"
+    }
+order: 6000

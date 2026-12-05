@@ -1,0 +1,8 @@
+name: DisasterAlert Local (Sprint 1 - Auth)
+values:
+  - key: baseUrl
+    value: 'http://localhost:8000'
+  - key: userToken
+    value: ''
+  - key: adminToken
+    value: ''

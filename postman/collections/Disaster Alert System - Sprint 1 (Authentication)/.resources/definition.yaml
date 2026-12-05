@@ -1,0 +1,6 @@
+$kind: collection
+description: Postman collection for testing Sprint 1 Authentication and Profile API endpoints.
+variables:
+  baseUrl: http://localhost:8000
+  userToken: ""
+  adminToken: ""
